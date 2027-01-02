@@ -2,12 +2,23 @@ const esc = t => String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"
 // link အပြည့်အစုံဆိုရင် ဒီတိုင်းသုံး၊ ID ဆိုရင် Drive link ပြောင်း
 const url = (v, make) => v.startsWith('http') ? v : make(v);
 
+// Drive link (သို့) ID ကို direct download link ပြောင်း
+function direct(v) {
+  if (!v) return '';
+  let id = v;
+  if (v.startsWith('http')) {
+    const m = v.match(/drive\.google\.com\/.*?(?:\/d\/|[?&]id=)([\w-]+)/);
+    if (!m) return v;  // Drive မဟုတ်တဲ့ link ဆိုရင် ဒီတိုင်းထား
+    id = m[1];
+  }
+  return 'https://drive.google.com/uc?export=download&id=' + id;
+}
+
 function card(b) {
   const cover = b.cover ? url(b.cover, id => 'https://lh3.googleusercontent.com/d/' + id) : '';
   const read = b.file ? url(b.file, id => `https://drive.google.com/file/d/${id}/view?usp=drivesdk`) : '';
-  let down = b.download;
-  if (down === undefined && b.file && !b.file.startsWith('http'))
-    down = 'https://drive.google.com/uc?export=download&id=' + b.file;
+  // download မထည့်ထားရင် file ကနေ အလိုလို ထုတ်ပေးမယ်
+  const down = direct(b.download === undefined ? b.file : b.download);
   return `<div class="book-card">
     ${cover ? `<img src="${esc(cover)}" alt="${esc(b.title)}" class="book-image" loading="lazy">` : ''}
     <div class="title">${esc(b.title)}</div>
