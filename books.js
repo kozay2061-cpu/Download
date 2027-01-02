@@ -8,7 +8,7 @@ const SECTIONS = [
   { title: "ဘဝကူးပြောင်းပုံမှ ဗောဒိပက္ခိယတရားထိ", cover: "16Rfj7bn9mkxgv6y7nQAhLUzTh4U886lE", file: "1ipLS_QDoFsPrRL0UVwRpef8H_ykRdh-W" },
   { title: "ပဉှာဝါရ", cover: "138GKLJDsyiRl35DQA1zfLtpszidwsSHK", file: "1yb0gWIhdqtQaOK3Cr2a0-6Ueu3QkqDYK" },
   { title: "ပဋ္ဌာန်း နိဿယျ", cover: "1g2DdXd8pd2xSM_q2DvcAVXbl3Xpt895s", file: "1ohp-je-qxOhRW9ZzZKL40YUYn31aN814" },
-  { title: "ဥပုဒ်သည်တို့မှတ်ဖွယ် ပုံဝတ္ထု‌လေးဆယ်", cover: "1TwqRn0jvgMg2O7Ey0dDPsyN8gWojlGBQ", file: "https://drive.google.com/file/d/1CWMjP0GkUbr_vkAHIBVpns0b2Gqc8fdy/view?usp=ZS-98xqUWx7tsP" },
+  { title: "ဥပုဒ်သည်တို့မှတ်ဖွယ် ပုံဝတ္ထု‌လေးဆယ်", cover: "1TwqRn0jvgMg2O7Ey0dDPsyN8gWojlGBQ", file: "1CWMjP0GkUbr_vkAHIBVpns0b2Gqc8fdy" },
   { title: "ဗုဒ္ဓဘာသာလက်စွဲကျမ်း ပတွဲ", cover: "19ubhPsy7bFdtp46Pq7CLysVuwYG8fvLy", file: "1dQIPTyeg3nIdrRkQWrte0kA1b1Hmr_yz" },
   { title: "ဗုဒ္ဓဘာသာလက်စွဲကျမ်း ဒုတွဲ", cover: "1k0vE04NWEHwFnEqbYNy8xYeD09qMF-m0", file: "19jM82GDqSDSMDB9RGOxJXl-T33xaJ7F-" },
   { title: "ဗုဒ္ဓဘာသာလက်စွဲကျမ်း တတွဲ", cover: "19EVSLbPao4h2StR_TVFfC-db9p0dpM4B", file: "1E_6MU62z-PvpqXI9rBEPlcbQbZ63oxDb" },
